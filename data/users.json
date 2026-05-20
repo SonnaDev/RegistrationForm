@@ -1,0 +1,16 @@
+[
+  {
+    "id": "af609427-5922-450c-8d79-f99597495c67",
+    "email": "test.user@example.com",
+    "passwordHash": "a109e36947ad56de1dca1cc49f0ef8ac9ad9a7b1aa0df41fb3c4cb73c1ff01ea",
+    "termsAccepted": true,
+    "createdAt": "2026-05-20T09:53:52.071Z"
+  },
+  {
+    "id": "02a7bb7d-0e30-4064-8881-78b0dc787712",
+    "email": "exemple@icloud.com",
+    "passwordHash": "92bfe5f50662650a7d77412f2b9a4b48288fad424e07c063eb5e60dfdda9271c",
+    "termsAccepted": true,
+    "createdAt": "2026-05-20T09:55:13.555Z"
+  }
+]
